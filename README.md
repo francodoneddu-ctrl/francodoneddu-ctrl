@@ -14,7 +14,7 @@ My focus is making the verification process clear and repeatable. Test coverage 
 
 ## Services
 
-- Solidity security reviews against an agreed specification
+- Specification and test-coverage review of existing Solidity contracts (test-focused, not a full audit)
 - Foundry unit, integration, fuzz, and invariant testing
 - CI setup and reproducible verification artifacts
 
